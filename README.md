@@ -1,2 +1,0 @@
-# smart-web-ai
-ai
